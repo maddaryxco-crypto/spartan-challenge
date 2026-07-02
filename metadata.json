@@ -1,0 +1,6 @@
+{
+  "name": "Spartan Challenge",
+  "description": "Train Like a Spartan. Become a Warrior. A 30-day elite fitness challenge inspired by Ancient Greek Spartan warriors. Track daily tasks, abs courses, weight, BMI, and level up your warrior rank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
